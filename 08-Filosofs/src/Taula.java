@@ -1,3 +1,4 @@
+package src;
 public class Taula {
     private final Filosof[] comensals;
     private final Forquilla[] forquilles;

@@ -1,3 +1,4 @@
+package src;
 public class Forquilla {
     public static final int LLIURE = -1;
     private int numero;
